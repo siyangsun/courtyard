@@ -4,7 +4,6 @@
 
 // print / save-as-PDF: article only
 @media print {
-  .sidebar, .page-footer, .search, .darkmode, .graph, .explorer { display: none !important; }
+  .sidebar, .page-footer { display: none !important; }
   .page > #quartz-body { display: block; }
-  .page { max-width: none; margin: 0; }
 }

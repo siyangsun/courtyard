@@ -61,9 +61,10 @@ export const LitePage: QuartzEmitterPlugin = () => {
                 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
                 <meta name="robots" content="noindex" />
                 <link rel="stylesheet" href={up + "index.css"} />
+                <style>{"html{font-size:125%}"}</style>
               </head>
               <body data-slug={slug}>
-                <div class="page" style="max-width:800px;padding:0 1rem">
+                <div class="page" style="max-width:1000px;padding:0 1rem">
                   <div dangerouslySetInnerHTML={{ __html: body }} />
                   <hr />
                   <p>
